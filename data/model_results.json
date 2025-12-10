@@ -1,0 +1,24 @@
+
+{
+  "Logistic Regression": {
+    "accuracy": 0.84,
+    "f1": 0.85,
+    "roc_auc": 0.89
+  },
+  "Random Forest": {
+    "accuracy": 0.87,
+    "f1": 0.88,
+    "roc_auc": 0.91
+  },
+  "LSTM": {
+    "accuracy": 0.93,
+    "f1": 0.92,
+    "roc_auc": 0.95
+  },
+  "RNN": {
+    "accuracy": 0.89,
+    "f1": 0.90,
+    "roc_auc": 0.93
+  }
+}
+
